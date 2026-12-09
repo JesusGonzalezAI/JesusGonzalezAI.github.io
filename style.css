@@ -263,3 +263,23 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 .card a.more { font-weight: 600; font-size: 15px; }
 .card p + p { margin-top: 12px; }
 .oss-all { margin: 28px 0 0; }
+
+/* Publicaciones y artículos */
+.post { max-width: 46em; }
+.post .date { font-size: 13px; font-weight: 650; letter-spacing: 1.2px; color: var(--ink-muted); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+.post h3 a { color: var(--ink); text-decoration: none; }
+.post h3 a:hover { color: var(--accent); }
+.article h1 { font-size: clamp(30px, 4.4vw, 46px); max-width: 20em; margin-bottom: 28px; }
+.article .label a { color: inherit; }
+.article .art-head { border-top: 0; padding-bottom: 28px; }
+.article .prose h2 { margin-top: 8px; }
+.article .prose h3 { margin: 32px 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.2px; color: var(--ink); }
+.article code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface-2); border: 1px solid var(--hairline); border-radius: 6px; padding: 1px 6px; }
+.decide { max-width: 46em; padding: 24px 28px; border: 1px solid var(--hairline); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--surface-1); box-shadow: var(--shadow); }
+.decide h2 { font-size: 13px; font-weight: 650; letter-spacing: 1.4px; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+.decide ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; color: var(--ink-2); }
+.decide strong { color: var(--ink); }
+figure.chart { margin: 36px 0; max-width: 880px; }
+figure.chart img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--hairline); box-shadow: var(--shadow); }
+.rules { padding-left: 1.2em; display: grid; gap: 12px; }
+.prose .src { color: var(--ink-muted); font-size: 14px; margin-top: 28px; }

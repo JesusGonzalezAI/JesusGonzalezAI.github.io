@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code tardaba 216 segundos en arrancar. Ahora tarda 2. · Jesús González Asenjo</title>
+<meta name="description" content="Cómo bajé el arranque de Claude Code de 216 s a 2 s y el coste por pregunta de 0,32 a 0,18 USD en mi repositorio personal: causas medidas, arreglos y tres reglas de método.">
+<meta name="author" content="Jesús González Asenjo">
+<link rel="canonical" href="https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d253d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code tardaba 216 segundos en arrancar. Ahora tarda 2.">
+<meta property="og:description" content="Cuatro causas medidas, sus arreglos y tres reglas de método. Arranque de 216 s a 2 s; coste por pregunta de 0,32 a 0,18 USD.">
+<meta property="og:url" content="https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/">
+<meta property="og:image" content="https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/arranque-es.webp">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="Jesús González Asenjo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Claude Code tardaba 216 segundos en arrancar. Ahora tarda 2.",
+  "alternativeHeadline": "Claude Code took 216 seconds to start. Now it takes 2.",
+  "datePublished": "2026-12-09",
+  "inLanguage": ["es", "en"],
+  "author": { "@type": "Person", "name": "Jesús González Asenjo", "url": "https://jesusgonzalez.ai/" },
+  "image": "https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/arranque-es.webp",
+  "mainEntityOfPage": "https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/"
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="/" aria-label="Inicio / Home">JG</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= ESPAÑOL -->
+<main lang="es" data-lang="es" class="article">
+  <section class="block art-head">
+    <div class="wrap">
+      <p class="label"><a href="/#publicaciones">Publicaciones</a> · 9 de diciembre de 2026</p>
+      <h1>Claude Code tardaba 216 segundos en arrancar. Ahora tarda 2.</h1>
+
+      <div class="decide">
+        <h2>Si decides</h2>
+        <ul>
+          <li><strong>Qué significa.</strong> Una sesión de Claude Code pasó de 216 s a 2 s hasta que la pregunta llega al modelo, y cada pregunta pasó de costar 0,32 a 0,18 USD, sin cambiar de modelo.</li>
+          <li><strong>Cuánto cuesta.</strong> Dos ajustes de git y unas frases de documentación corregidas. No hace falta ningún servicio ni herramienta nueva.</li>
+          <li><strong>Qué haría yo.</strong> Medir antes de tocar nada, empezar por la espera más larga y comprobar cada arreglo con el modelo que uso de verdad.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="prose">
+        <h2>Si construyes</h2>
+        <p class="first">Trabajo con Claude Code sobre un repositorio personal de unos 4.000 ficheros versionados. Lo uso desde un portátil que accede al repositorio por una carpeta de red (SMB). En una pregunta real tardé 210 segundos de punta a punta, y solo 19 eran trabajo útil. El resto era arranque de sesión y lectura de documentos que un comando resolvía en menos de un segundo.</p>
+        <p>Medí cada sospechoso por separado. Estas son las causas, ordenadas por lo que costaban.</p>
+
+        <h3>1. Un git status sobre la carpeta de red: 192,4 s a 3,1 s</h3>
+        <p>Claude Code ejecuta <code>git status</code> al abrir cada sesión. Con el repositorio en una carpeta de red, git preguntaba por los 4.072 ficheros uno a uno, a unos 37 ms por ida y vuelta. Eso suma unos 150 s solo en espera.</p>
+        <p>Lo arreglé con dos ajustes, <code>index.threads = 32</code> y <code>core.checkStat = minimal</code>. El primero consulta los ficheros en paralelo. El segundo usa una comprobación más ligera. Los apliqué en un fichero aparte, activado con <code>includeIf</code> solo para repositorios sobre disco de red, para no tocar la configuración del propio repositorio.</p>
+      </div>
+
+      <figure class="chart">
+        <img src="arranque-es.webp" width="2200" height="1542" loading="lazy" alt="Gráfica de barras: el arranque de sesión baja de 216 s a 2,0 s y el git status sobre carpeta de red de 192,4 s a 3,1 s.">
+      </figure>
+
+      <div class="prose">
+        <h3>2. Frases de la documentación que mandaban leer donde había un comando: 0,32 a 0,18 USD por pregunta</h3>
+        <p>Tres frases de mis ficheros de instrucciones invitaban al agente a leer documentos donde existía un comando. La más cara iba tras consultar los pendientes: recorría ocho elementos en bucle y acababa buscando en un plan. Otra decía «para operar el servidor, lee primero su guía». Eso hacía leer 22,7 kB para responder cuánta memoria libre había, cuando un único comando lo contesta.</p>
+        <p>Cambié las frases para que la salida del comando sea la respuesta y la guía se lea solo al modificar algo. Antes, 5 de 6 ejecuciones leían documentos de más. Después, 6 de 6 usaron una sola herramienta. El coste medio bajó de 0,32 a 0,18 USD por pregunta.</p>
+
+        <h3>3. Una herramienta anunciada que la sesión no tenía: de 116 s a 9,3 s</h3>
+        <p>Mi documentación mencionaba un servicio MCP que existía, pero que no estaba registrado en la configuración de la sesión. El agente lo intentaba, fallaba y empezaba a adivinar nombres de tabla con una herramienta genérica de base de datos. Para una pregunta de consumo de combustible hizo 11 llamadas, leyó 52,5 kB y tardó 116 s.</p>
+        <p>Primero nombré el esquema y las tablas en el registro del proyecto: 3 llamadas y 18,5 s. Después registré el servicio y su herramienta de resumen: 2 llamadas, 0,5 kB y 9,3 s. Un barrido encontró otros 9 servicios anunciados y no registrados. Temía que registrarlos hinchara el contexto, y los 9 juntos costaron 516 tokens frente a los 5.220 que había estimado.</p>
+
+        <h3>4. Un plugin en el contexto fijo: unos 2.100 tokens</h3>
+        <p>Un plugin de estilo añadía entre 1.894 y 2.114 tokens al contexto de todas las sesiones. Lo retiré. El contexto fijo bajó de 28.973 a 26.859 tokens, verificado en dos ejecuciones idénticas.</p>
+      </div>
+
+      <figure class="chart">
+        <img src="coste-es.webp" width="2200" height="1812" loading="lazy" alt="Gráfica de barras: el coste medio por pregunta baja de 0,32 a 0,18 USD y dos preguntas concretas pasan de 76,9 s y 4 herramientas a 42,9 s y 1, y de 43,9 s y 2 herramientas a 31,9 s y 1.">
+      </figure>
+
+      <div class="prose">
+        <h3>Lo que no era el problema</h3>
+        <p>Descarté varios sospechosos con medición. Los servidores MCP como contexto costaban entre 221 y 712 tokens, porque van diferidos. El listado de skills y de comandos sumaba 731 tokens, y la estimación por tamaño de texto decía unos 3.800. Los hooks de arranque tardaban 0,2 s, la autenticación en la nube 3,0 s y el modo de permisos automático quedaba dentro del ruido.</p>
+        <p>Los ficheros de instrucciones tampoco sobraban. Quitarlos ahorra contexto fijo, pero el agente lee documentos largos y la pregunta sale más cara: 0,12 USD con la configuración completa y 0,17 USD sin ellos.</p>
+
+        <h2>Tres reglas de método</h2>
+        <ol class="rules">
+          <li><strong>Medir con el modelo de verdad, no con un sustituto.</strong> Casi todo lo medí con un modelo más pequeño y eso escondió el problema. Con el modelo que uso cada día, las mismas preguntas se portaban mucho peor, porque amplía la respuesta por su cuenta donde el pequeño se detiene.</li>
+          <li><strong>Los caracteres no predicen los tokens.</strong> Tres veces en un día la estimación por tamaño de texto falló por un factor de entre 5 y 11. Solo vale restar el contexto fijo medido de dos configuraciones.</li>
+          <li><strong>Si la documentación promete una respuesta, tiene que haber una herramienta que la dé.</strong> Cuando no la hay, el agente no dice que no puede. Se inventa el motivo.</li>
+        </ol>
+
+        <h2>Lo aprendido</h2>
+        <p>La mayor parte de la espera no estaba en el modelo, sino en una orden de red que nadie miraba y en frases mías que empujaban al agente a leer de más. Ninguna de las dos causas se veía sin cronometrar.</p>
+        <p>Para que no vuelva a pasar mantengo una batería de 20 preguntas con ruta conocida. Falla si el agente usa más herramientas o lee más de lo declarado. Si sale en rojo, corrijo la frase de la documentación y nunca subo el techo para que quepa el mal comportamiento.</p>
+        <p class="src">Fuente: mediciones propias del 25 de agosto de 2026. Tiempos cronometrados y tokens del campo <code>usage</code> de los registros de sesión de Claude Code. El coste solo se compara con la caché de prompt en el mismo estado.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================================================= ENGLISH -->
+<main lang="en" data-lang="en" class="article" hidden>
+  <section class="block art-head">
+    <div class="wrap">
+      <p class="label"><a href="/?lang=en#writing">Writing</a> · 9 December 2026</p>
+      <h1>Claude Code took 216 seconds to start. Now it takes 2.</h1>
+
+      <div class="decide">
+        <h2>If you decide</h2>
+        <ul>
+          <li><strong>What it means.</strong> A Claude Code session went from 216 s to 2 s until the question reaches the model, and each question went from costing 0.32 to 0.18 USD, with the same model.</li>
+          <li><strong>What it costs.</strong> Two git settings and a few corrected sentences of documentation. No new service or tool is needed.</li>
+          <li><strong>What I would do.</strong> Measure before touching anything, start with the longest wait, and check each fix with the model I really use.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="prose">
+        <h2>If you build</h2>
+        <p class="first">I use Claude Code on a personal repository of about 4,000 tracked files. I work from a laptop that reaches the repository over a network share (SMB). One real question took 210 seconds end to end, and only 19 of them were useful work. The rest was session startup and reading documents that a command could answer in under a second.</p>
+        <p>I measured each suspect on its own. These are the causes, ordered by what they cost.</p>
+
+        <h3>1. A git status over the network share: 192.4 s to 3.1 s</h3>
+        <p>Claude Code runs <code>git status</code> when it opens each session. With the repository on a network share, git asked about the 4,072 files one by one, at about 37 ms per round trip. That adds up to roughly 150 s of pure waiting.</p>
+        <p>I fixed it with two settings, <code>index.threads = 32</code> and <code>core.checkStat = minimal</code>. The first queries files in parallel. The second uses a lighter check. I applied them in a separate file, enabled with <code>includeIf</code> only for repositories on a network disk, so the repository's own configuration stays untouched.</p>
+      </div>
+
+      <figure class="chart">
+        <img src="arranque-en.webp" width="2200" height="1542" loading="lazy" alt="Bar chart: session startup drops from 216 s to 2.0 s and git status over a network share from 192.4 s to 3.1 s.">
+      </figure>
+
+      <div class="prose">
+        <h3>2. Documentation sentences that sent the agent to read where a command existed: 0.32 to 0.18 USD per question</h3>
+        <p>Three sentences in my instruction files invited the agent to read documents where a command already existed. The most expensive one came after checking pending items: it walked through eight items in a loop and ended up searching a plan. Another said “to operate the server, read its guide first”. That made it read 22.7 kB to answer how much memory was free, when a single command answers it.</p>
+        <p>I changed the sentences so the command output is the answer and the guide is read only when something is being changed. Before, 5 of 6 runs read extra documents. After, 6 of 6 used a single tool. The average cost dropped from 0.32 to 0.18 USD per question.</p>
+
+        <h3>3. An advertised tool the session did not have: 116 s to 9.3 s</h3>
+        <p>My documentation mentioned an MCP service that existed but was not registered in the session configuration. The agent tried it, failed, and started guessing table names with a generic database tool. For a fuel consumption question it made 11 calls, read 52.5 kB and took 116 s.</p>
+        <p>First I named the schema and tables in the project registry: 3 calls and 18.5 s. Then I registered the service and its summary tool: 2 calls, 0.5 kB and 9.3 s. A sweep found 9 more services advertised but not registered. I feared that registering them would bloat the context, and the 9 together cost 516 tokens against the 5,220 I had estimated.</p>
+
+        <h3>4. A plugin in the fixed context: about 2,100 tokens</h3>
+        <p>A style plugin added between 1,894 and 2,114 tokens to the context of every session. I removed it. The fixed context dropped from 28,973 to 26,859 tokens, verified in two identical runs.</p>
+      </div>
+
+      <figure class="chart">
+        <img src="coste-en.webp" width="2200" height="1812" loading="lazy" alt="Bar chart: average cost per question drops from 0.32 to 0.18 USD, and two specific questions go from 76.9 s and 4 tools to 42.9 s and 1, and from 43.9 s and 2 tools to 31.9 s and 1.">
+      </figure>
+
+      <div class="prose">
+        <h3>What was not the problem</h3>
+        <p>I ruled out several suspects by measuring. MCP servers as context cost between 221 and 712 tokens, because they are deferred. The list of skills and commands added up to 731 tokens, where a character-based estimate said about 3,800. Startup hooks took 0.2 s, cloud authentication 3.0 s, and the automatic permission mode was within the noise.</p>
+        <p>The instruction files were not excess either. Removing them saves fixed context, but the agent reads long documents and each question costs more: 0.12 USD with the full configuration and 0.17 USD without them.</p>
+
+        <h2>Three rules of method</h2>
+        <ol class="rules">
+          <li><strong>Measure with the real model, not a stand-in.</strong> I measured almost everything with a smaller model and that hid the problem. With the model I use every day, the same questions behaved much worse, because it expands the answer on its own where the small one stops.</li>
+          <li><strong>Characters do not predict tokens.</strong> Three times in one day the estimate from text size was off by a factor of 5 to 11. Only subtracting the measured fixed context of two configurations is valid.</li>
+          <li><strong>If the documentation promises an answer, a tool must provide it.</strong> When there is none, the agent does not say it cannot. It invents the reason.</li>
+        </ol>
+
+        <h2>What I learned</h2>
+        <p>Most of the wait was not in the model. It was a network command nobody was looking at and sentences of mine that pushed the agent to read too much. Neither cause was visible without a stopwatch.</p>
+        <p>To keep it from happening again I keep a battery of 20 questions with a known route. It fails if the agent uses more tools or reads more than declared. When it turns red, I fix the documentation sentence and never raise the ceiling to fit the bad behaviour.</p>
+        <p class="src">Source: my own measurements, 25 August 2026. Timings stopwatched, and tokens from the <code>usage</code> field of the Claude Code session logs. Cost is only compared with the prompt cache in the same state.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang-text="es">© 2026 Jesús González Asenjo. Las opiniones de esta web son mías y no representan a Pegasystems.</span>
+    <span data-lang-text="en" hidden>© 2026 Jesús González Asenjo. Views on this site are my own and do not represent Pegasystems.</span>
+    <span><a href="/">jesusgonzalez.ai</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var titles = {
+    es: 'Claude Code tardaba 216 segundos en arrancar. Ahora tarda 2. · Jesús González Asenjo',
+    en: 'Claude Code took 216 seconds to start. Now it takes 2. · Jesús González Asenjo'
+  };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.dataset.lang !== l; });
+    document.querySelectorAll('[data-lang-text]').forEach(function (s) { s.hidden = s.dataset.langText !== l; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var fromUrl = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'es').toLowerCase();
+  if (fromUrl === 'es' || fromUrl === 'en') setLang(fromUrl);
+  else setLang(saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>

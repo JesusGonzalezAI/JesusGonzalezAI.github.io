@@ -6,6 +6,10 @@
 
 - [Home](https://jesusgonzalez.ai/): professional profile in Spanish and English. About, what he does, selected achievements, experience, recognition, areas, education and contact.
 
+## Writing
+
+- [Claude Code took 216 seconds to start. Now it takes 2.](https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/): four measured causes, their fixes and three rules of method (Spanish and English; startup 216 s to 2 s, cost per question 0.32 to 0.18 USD).
+
 ## Open source
 
 - [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from a local AI lab on an AMD Strix Halo mini PC (55 models, 503 runs, CSV data).
