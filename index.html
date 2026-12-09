@@ -51,6 +51,8 @@
 <header class="top">
   <div class="wrap">
     <a class="mono" href="#" aria-label="Inicio">JG</a>
+    <nav class="menu" aria-label="Secciones" data-lang-text="es"><a href="#laboratorio">Laboratorio</a><a href="#sobre-mi">Sobre mí</a><a href="#publicaciones">Publicaciones</a><a href="#recorrido">Recorrido</a><a href="#codigo-abierto">Código</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Contacto</a></nav>
+    <nav class="menu" aria-label="Sections" data-lang-text="en" hidden><a href="#lab">Lab</a><a href="#about">About</a><a href="#writing">Writing</a><a href="#journey">Journey</a><a href="#open-source">Code</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <button type="button" data-lang="es" aria-pressed="true">ES</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -66,12 +68,27 @@
       <div>
         <p class="kicker rise">Preventa · Arquitectura de soluciones · IA con agentes</p>
         <h1 class="rise d1">Jesús González Asenjo</h1>
+        <p class="promesa rise d1">Diseño soluciones para el sector público y mido la IA en mi propio laboratorio.</p>
         <p class="role rise d1">Principal Solutions Consultant en Pegasystems<span class="dot">·</span>Sector público<span class="dot">·</span>Madrid</p>
         <p class="lead rise d2">Llevo más de 23 años diseñando soluciones de software empresarial, los últimos siete en Pegasystems con las grandes cuentas del sector público español. Presento cada solución con la misma solvencia ante un comité de dirección que ante un equipo técnico.</p>
         <div class="actions rise d3">
           <a class="btn primary" href="https://www.linkedin.com/in/jes%C3%BAs-gonz%C3%A1lez-asenjo/" rel="me noopener" target="_blank"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
           <a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>GitHub</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="laboratorio">
+    <div class="wrap">
+      <p class="label">EL LABORATORIO</p>
+      <h2>IA local en un mini PC, medida</h2>
+      <div class="prose"><p>Un mini PC AMD Strix Halo con 128 GB ejecuta en casa, sin conexión, modelos de 30 a 80 mil millones de parámetros. Mido cada modelo y publico los datos con la línea de comandos de cada ejecución, para saber qué velocidad esperar de un equipo así y cómo medirla bien.</p></div>
+      <div class="stats"><div class="stat"><p class="big">115<small> tok/s</small></p><p>El modelo más rápido escribe 500 palabras en unos 6 segundos.</p></div><div class="stat"><p class="big">55<small> modelos · 503 ejecuciones</small></p><p>Datos abiertos en CSV, con su diccionario.</p></div><div class="stat"><p class="big">15<small> de 24</small></p><p>Respuestas mejores en mi banco de pruebas al cambiar de modelo.</p></div></div>
+      <figure class="chart"><a href="/recorrido/10-laboratorio/#lo-ultimo"><img src="/recorrido/10-laboratorio/relevo-es.webp" width="2400" height="1696" loading="lazy" alt="Barras de velocidad y memoria: Qwen3.8-Flash-Next escribe a 44-48 tok/s con 97 GB; Qwen4 en 4 bits, a 115 tok/s con unos 40 GB; en 8 bits, a 74-83 tok/s con unos 46-52 GB."></a></figure>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/JesusGonzalezAI/strix-halo-lab" rel="noopener" target="_blank">Ver strix-halo-lab en GitHub</a>
+        <a class="btn" href="/recorrido/10-laboratorio/#lo-ultimo">Lo último: Qwen4 en 4 y en 8 bits</a>
       </div>
     </div>
   </section>
@@ -117,6 +134,40 @@
     </div>
   </section>
 
+  <section class="block" id="codigo-abierto">
+    <div class="wrap">
+      <p class="label">En GitHub</p>
+      <h2>Código abierto</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="ico"><svg><use href="#i-numcheck"/></svg></div>
+          <h3>cifras</h3>
+          <p>Es una librería pequeña de Python que comprueba que cada número de una respuesta de un modelo sale de los datos o de una cuenta sencilla. No necesita llamar a otro modelo. Con ella dejé de repasar con el modelo la mayoría de las respuestas.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/cifras" rel="noopener" target="_blank">Ver en GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-wheel"/></svg></div>
+          <h3>VNM-Control</h3>
+          <p>Es una aplicación para ajustar en directo el force feedback de las bases de simulación VNM sin salir del juego. Incluye atajos de teclado, detección automática del juego y perfiles. La hice para mi propio uso en simulación de carreras.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/VNM-Control" rel="noopener" target="_blank">Ver en GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-agents"/></svg></div>
+          <h3>agent-ops</h3>
+          <p>Son herramientas pequeñas para agentes de código que trabajan en casa: un guarda que bloquea comandos peligrosos, un lanzador de trabajos largos y un delegado para lectura masiva con un modelo local. Cada una es un fichero corto que se puede leer antes de fiarse.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/agent-ops" rel="noopener" target="_blank">Ver en GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-bench"/></svg></div>
+          <h3>quickshell-cockpit</h3>
+          <p>Es un panel de control para un portátil Linux que se abre sobre el escritorio con una tecla. Reúne batería, red, memoria, gráfica y modelos de IA locales en una sola pantalla. Incluye un modo de demostración con datos de ejemplo para ver y cambiar el diseño sin el equipo real.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/quickshell-cockpit" rel="noopener" target="_blank">Ver en GitHub</a></p>
+        </article>
+      </div>
+      <p class="oss-all"><a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>Ver todo en GitHub</a></p>
+    </div>
+  </section>
+
   <section class="block soft" id="que-hago">
     <div class="wrap">
       <p class="label">Qué hago</p>
@@ -151,47 +202,6 @@
         <li><svg><use href="#i-check"/></svg><span><strong>Pruebas de concepto de IA con agentes.</strong> Marcaron la estrategia del cliente y evolucionaron a pilotos en producción.</span></li>
         <li><svg><use href="#i-check"/></svg><span><strong>Ponente habitual.</strong> Participo en congresos del sector, foros de transformación digital y encuentros con directivos.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="block" id="codigo-abierto">
-    <div class="wrap">
-      <p class="label">En GitHub</p>
-      <h2>Código abierto</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="ico"><svg><use href="#i-bench"/></svg></div>
-          <h3>strix-halo-lab</h3>
-          <p>Mido modelos de lenguaje en mi laboratorio de IA local, sobre un mini PC AMD Strix Halo. Publico 55 modelos y 503 ejecuciones con la línea de comandos completa de cada una. Sirve para entender qué velocidad se puede esperar de un equipo así y cómo medirla bien.</p>
-          <p>Lo último, del 9 de diciembre: <a href="/recorrido/10-laboratorio/#lo-ultimo">Qwen4 en 4 y en 8 bits, frente al modelo de casi 100 GB al que sustituyó</a>.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/strix-halo-lab" rel="noopener" target="_blank">Ver en GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-numcheck"/></svg></div>
-          <h3>cifras</h3>
-          <p>Es una librería pequeña de Python que comprueba que cada número de una respuesta de un modelo sale de los datos o de una cuenta sencilla. No necesita llamar a otro modelo. Con ella dejé de repasar con el modelo la mayoría de las respuestas.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/cifras" rel="noopener" target="_blank">Ver en GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-wheel"/></svg></div>
-          <h3>VNM-Control</h3>
-          <p>Es una aplicación para ajustar en directo el force feedback de las bases de simulación VNM sin salir del juego. Incluye atajos de teclado, detección automática del juego y perfiles. La hice para mi propio uso en simulación de carreras.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/VNM-Control" rel="noopener" target="_blank">Ver en GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-agents"/></svg></div>
-          <h3>agent-ops</h3>
-          <p>Son herramientas pequeñas para agentes de código que trabajan en casa: un guarda que bloquea comandos peligrosos, un lanzador de trabajos largos y un delegado para lectura masiva con un modelo local. Cada una es un fichero corto que se puede leer antes de fiarse.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/agent-ops" rel="noopener" target="_blank">Ver en GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-bench"/></svg></div>
-          <h3>quickshell-cockpit</h3>
-          <p>Es un panel de control para un portátil Linux que se abre sobre el escritorio con una tecla. Reúne batería, red, memoria, gráfica y modelos de IA locales en una sola pantalla. Incluye un modo de demostración con datos de ejemplo para ver y cambiar el diseño sin el equipo real.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/quickshell-cockpit" rel="noopener" target="_blank">Ver en GitHub</a></p>
-        </article>
-      </div>
-      <p class="oss-all"><a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>Ver todo en GitHub</a></p>
     </div>
   </section>
 
@@ -288,12 +298,27 @@
       <div>
         <p class="kicker">Presales · Solution architecture · Agentic AI</p>
         <h1>Jesús González Asenjo</h1>
+        <p class="promesa">I design solutions for the public sector and measure AI in my own lab.</p>
         <p class="role">Principal Solutions Consultant at Pegasystems<span class="dot">·</span>Public sector<span class="dot">·</span>Madrid</p>
         <p class="lead">I have spent more than 23 years designing enterprise software solutions, the last seven at Pegasystems working with Spain's largest public sector accounts. I present each solution with the same confidence to an executive committee as to a technical team.</p>
         <div class="actions">
           <a class="btn primary" href="https://www.linkedin.com/in/jes%C3%BAs-gonz%C3%A1lez-asenjo/" rel="me noopener" target="_blank"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
           <a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>GitHub</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="lab">
+    <div class="wrap">
+      <p class="label">THE LAB</p>
+      <h2>Local AI on one mini PC, measured</h2>
+      <div class="prose"><p>One AMD Strix Halo mini PC with 128 GB runs models of 30 to 80 billion parameters at home, offline. I measure every model and publish the data with the command line of each run, to show what speed to expect from a machine like this and how to measure it properly.</p></div>
+      <div class="stats"><div class="stat"><p class="big">115<small> tok/s</small></p><p>The fastest model writes 500 words in about 6 seconds.</p></div><div class="stat"><p class="big">55<small> models · 503 runs</small></p><p>Open data in CSV, with its dictionary.</p></div><div class="stat"><p class="big">15<small> of 24</small></p><p>Better answers on my own test bank after switching models.</p></div></div>
+      <figure class="chart"><a href="/recorrido/10-laboratorio/?lang=en#latest"><img src="/recorrido/10-laboratorio/relevo-en.webp" width="2400" height="1648" loading="lazy" alt="Bars for speed and memory: Qwen3.8-Flash-Next writes at 44-48 tok/s with 97 GB; Qwen4 in 4 bits at 115 tok/s with about 40 GB; in 8 bits at 74-83 tok/s with about 46-52 GB."></a></figure>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/JesusGonzalezAI/strix-halo-lab" rel="noopener" target="_blank">See strix-halo-lab on GitHub</a>
+        <a class="btn" href="/recorrido/10-laboratorio/?lang=en#latest">Latest: Qwen4 in 4 and 8 bits</a>
       </div>
     </div>
   </section>
@@ -339,6 +364,40 @@
     </div>
   </section>
 
+  <section class="block" id="open-source">
+    <div class="wrap">
+      <p class="label">On GitHub</p>
+      <h2>Open source</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="ico"><svg><use href="#i-numcheck"/></svg></div>
+          <h3>cifras</h3>
+          <p>A small Python library that checks that every number in a model answer comes from the data or a simple calculation. It does not need to call another model. It let me stop reviewing most answers with the model.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/cifras" rel="noopener" target="_blank">View on GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-wheel"/></svg></div>
+          <h3>VNM-Control</h3>
+          <p>An app to tune the force feedback of VNM sim racing bases live without leaving the game. It has hotkeys, automatic game detection and profiles. I built it for my own sim racing.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/VNM-Control" rel="noopener" target="_blank">View on GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-agents"/></svg></div>
+          <h3>agent-ops</h3>
+          <p>Small tools for coding agents that work at home: a guard that blocks dangerous commands, a runner for long jobs and a delegate for bulk reading with a local model. Each one is a short file you can read before you trust it.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/agent-ops" rel="noopener" target="_blank">View on GitHub</a></p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg><use href="#i-bench"/></svg></div>
+          <h3>quickshell-cockpit</h3>
+          <p>A control panel for a Linux laptop that opens over the desktop with one key. It puts battery, network, memory, graphics and local AI models on one screen. It includes a demo mode with sample data so you can see and change the design without the real hardware.</p>
+          <p><a class="more" href="https://github.com/JesusGonzalezAI/quickshell-cockpit" rel="noopener" target="_blank">View on GitHub</a></p>
+        </article>
+      </div>
+      <p class="oss-all"><a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>See everything on GitHub</a></p>
+    </div>
+  </section>
+
   <section class="block soft" id="what-i-do">
     <div class="wrap">
       <p class="label">What I do</p>
@@ -373,47 +432,6 @@
         <li><svg><use href="#i-check"/></svg><span><strong>Agentic AI proofs of concept.</strong> They shaped client strategy and evolved into production pilots.</span></li>
         <li><svg><use href="#i-check"/></svg><span><strong>Regular speaker.</strong> I take part in industry conferences, digital transformation summits and executive forums.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="block" id="open-source">
-    <div class="wrap">
-      <p class="label">On GitHub</p>
-      <h2>Open source</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="ico"><svg><use href="#i-bench"/></svg></div>
-          <h3>strix-halo-lab</h3>
-          <p>I measure language models in my local AI lab, built on an AMD Strix Halo mini PC. I publish 55 models and 503 runs with the full command line of each one. It shows what speed you can expect from a machine like this and how to measure it properly.</p>
-          <p>Latest, from 9 December: <a href="/recorrido/10-laboratorio/?lang=en#latest">Qwen4 in 4 and 8 bits, against the nearly 100 GB model it replaced</a>.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/strix-halo-lab" rel="noopener" target="_blank">View on GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-numcheck"/></svg></div>
-          <h3>cifras</h3>
-          <p>A small Python library that checks that every number in a model answer comes from the data or a simple calculation. It does not need to call another model. It let me stop reviewing most answers with the model.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/cifras" rel="noopener" target="_blank">View on GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-wheel"/></svg></div>
-          <h3>VNM-Control</h3>
-          <p>An app to tune the force feedback of VNM sim racing bases live without leaving the game. It has hotkeys, automatic game detection and profiles. I built it for my own sim racing.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/VNM-Control" rel="noopener" target="_blank">View on GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-agents"/></svg></div>
-          <h3>agent-ops</h3>
-          <p>Small tools for coding agents that work at home: a guard that blocks dangerous commands, a runner for long jobs and a delegate for bulk reading with a local model. Each one is a short file you can read before you trust it.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/agent-ops" rel="noopener" target="_blank">View on GitHub</a></p>
-        </article>
-        <article class="card">
-          <div class="ico"><svg><use href="#i-bench"/></svg></div>
-          <h3>quickshell-cockpit</h3>
-          <p>A control panel for a Linux laptop that opens over the desktop with one key. It puts battery, network, memory, graphics and local AI models on one screen. It includes a demo mode with sample data so you can see and change the design without the real hardware.</p>
-          <p><a class="more" href="https://github.com/JesusGonzalezAI/quickshell-cockpit" rel="noopener" target="_blank">View on GitHub</a></p>
-        </article>
-      </div>
-      <p class="oss-all"><a class="btn" href="https://github.com/JesusGonzalezAI" rel="me noopener" target="_blank"><svg><use href="#i-github"/></svg>See everything on GitHub</a></p>
     </div>
   </section>
 
