@@ -20,6 +20,9 @@
 - [Fuel prices](https://jesusgonzalez.ai/recorrido/05-gasolina/): One line in the morning brief, only when the price drops.
 - [Investments](https://jesusgonzalez.ai/recorrido/06-inversiones/): The closing brief, a tool that does the maths and a second layer that gives opinions.
 - [Email](https://jesusgonzalez.ai/recorrido/07-correo/): Sorting three accounts without deleting anything.
+- [Chess with the family](https://jesusgonzalez.ai/recorrido/08-ajedrez/): Stockfish decides in the browser and the local model only comments.
+- [Meetings and voice](https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/): Record, transcribe and summarise without the audio leaving home.
+- [The lab and the plumbing](https://jesusgonzalez.ai/recorrido/10-laboratorio/): Measuring the models, protecting the agent and publishing what I learned.
 
 ## Open source
 

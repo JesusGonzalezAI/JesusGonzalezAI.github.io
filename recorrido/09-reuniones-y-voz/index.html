@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reuniones y voz · Jesús González Asenjo</title>
+<meta name="description" content="Una grabadora propia: el móvil graba, un mini PC de IA transcribe y un modelo local escribe las notas. El audio no sale de casa.">
+<meta name="author" content="Jesús González Asenjo">
+<link rel="canonical" href="https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d253d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reuniones y voz">
+<meta property="og:description" content="Una grabadora propia: el móvil graba, un mini PC de IA transcribe y un modelo local escribe las notas. El audio no sale de casa.">
+<meta property="og:url" content="https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/">
+<meta property="og:image" content="https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="Jesús González Asenjo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Reuniones y voz","alternativeHeadline":"Meetings and voice","datePublished":"2026-12-09","inLanguage":["es","en"],"author":{"@type":"Person","name":"Jesús González Asenjo","url":"https://jesusgonzalez.ai/"},"image":"https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/og.jpg","mainEntityOfPage":"https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/"}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="/" aria-label="Inicio / Home">JG</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= ESPAÑOL -->
+<main lang="es" data-lang="es" class="article">
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/">Mi recorrido con la IA</a> · Capítulo 9 de 10</p><h1>Reuniones y voz</h1><div class="decide"><h2>Si decides</h2><ul><li><strong>Qué significa.</strong> Grabo una reunión con el móvil y, minutos después, tengo la transcripción, las notas por secciones y un buscador de lo que se dijo.</li><li><strong>Cuánto cuesta.</strong> El mini PC de IA que ya tenía y el almacenamiento del NAS. No hay suscripción a un servicio de transcripción.</li><li><strong>Qué haría yo.</strong> Mantener el audio en casa desde el primer paso y decidir en cada caso si se puede grabar a otras personas.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>El problema</h2><p class="first">Los servicios de transcripción comerciales envían el audio a una nube. Mis reuniones incluyen conversaciones de trabajo y personales, y no quería que salieran de casa. Tampoco quería perder un compromiso por no tomar notas.</p><h2>Cómo lo resuelve</h2><p>El móvil graba y sube el audio a mi servidor. Un servidor de reconocimiento de voz, basado en Whisper y ejecutado en el mini PC de IA, lo transcribe. Un podcast de 104 minutos que tardaba una hora y media en la CPU tarda unos 4 minutos allí.</p><p>Un paso determinista limpia la transcripción: une frases, quita bucles y elimina las frases fantasma que Whisper se inventa en los silencios. Después el modelo local escribe las notas por secciones, con marcas de minuto. Otro modelo separa las voces y aprende a reconocerlas cuando pongo nombre a una.</p><p>El resultado es una nota por reunión y un buscador por frases. Mi regla es que grabar a otras personas exige su permiso, y esa decisión es mía en cada caso. El sistema no opina.</p></div><figure class="chart"><img src="esquema-es.webp" width="2200" height="1034" alt="Esquema de cómo se mueve la información en este capítulo: entrada, herramientas, modelo local y resultado."></figure><div class="prose"><h2>Cómo se ve</h2><p>La imagen muestra la lista de grabaciones, las notas por secciones y el buscador, con una reunión inventada y personas genéricas.</p></div><figure class="chart"><img src="pantalla-es.webp" width="2200" height="1134" alt="Recreación con datos ficticios de las pantallas de este capítulo."></figure><div class="prose"><h2>Lo que aprendí</h2><ul class="rules"><li>Whisper inventa frases en el silencio, como «Gracias». Si una frase corta se repite muchas veces, la elimino.</li><li>Compruebo las notas con una herramienta que imprime solo medidas, no texto. Me dice si cupo la transcripción y si están todas las secciones.</li><li>El bot aún no tiene herramientas de esta grabadora. Todavía no puedo pedirle por chat las notas de la reunión de ayer.</li></ul></div><nav class="chapnav"><a href="/recorrido/08-ajedrez/">&larr; Capítulo anterior: El ajedrez en familia</a><a href="/recorrido/">Volver al índice</a><a href="/recorrido/10-laboratorio/">Capítulo siguiente: El laboratorio y la fontanería &rarr;</a></nav></div></section>
+</main>
+
+<!-- ======================================================= ENGLISH -->
+<main lang="en" data-lang="en" class="article" hidden>
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/?lang=en">My journey to AI</a> · Chapter 9 of 10</p><h1>Meetings and voice</h1><div class="decide"><h2>If you decide</h2><ul><li><strong>What it means.</strong> I record a meeting with my phone and minutes later I have the transcript, the notes by section and a search for what was said.</li><li><strong>What it costs.</strong> The AI mini PC I already had and NAS storage. There is no subscription to a transcription service.</li><li><strong>What I would do.</strong> Keep the audio at home from the first step and decide case by case whether other people can be recorded.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>The problem</h2><p class="first">Commercial transcription services send the audio to a cloud. My meetings include work and personal conversations, and I did not want them to leave home. I also did not want to lose a commitment for lack of notes.</p><h2>How it solves it</h2><p>The phone records and uploads the audio to my server. A speech recognition server, based on Whisper and running on the AI mini PC, transcribes it. A 104-minute podcast that took an hour and a half on the CPU takes about 4 minutes there.</p><p>A deterministic step cleans the transcript: it joins sentences, removes loops and deletes the ghost phrases Whisper invents in silences. Then the local model writes the notes by section, with minute marks. Another model separates the voices and learns to recognise them when I name one.</p><p>The result is one note per meeting and a search by sentence. My rule is that recording other people requires their permission, and that decision is mine each time. The system has no opinion.</p></div><figure class="chart"><img src="esquema-en.webp" width="2200" height="1034" alt="Diagram of how information moves in this chapter: input, tools, local model and result."></figure><div class="prose"><h2>How it looks</h2><p>The image shows the list of recordings, the notes by section and the search, with an invented meeting and generic people.</p></div><figure class="chart"><img src="pantalla-en.webp" width="2200" height="1134" alt="Recreation with made-up data of this chapter&#x27;s screens."></figure><div class="prose"><h2>What I learned</h2><ul class="rules"><li>Whisper invents phrases in silence, such as “Thank you”. If a short phrase repeats many times, I remove it.</li><li>I check the notes with a tool that prints only measures, not text. It tells me whether the transcript fitted and whether every section is present.</li><li>The bot does not have tools for this recorder yet. I cannot yet ask it in chat for the notes of yesterday&#x27;s meeting.</li></ul></div><nav class="chapnav"><a href="/recorrido/08-ajedrez/?lang=en">&larr; Previous chapter: Chess with the family</a><a href="/recorrido/?lang=en">Back to the index</a><a href="/recorrido/10-laboratorio/?lang=en">Next chapter: The lab and the plumbing &rarr;</a></nav></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang-text="es">© 2026 Jesús González Asenjo. Las opiniones de esta web son mías y no representan a Pegasystems.</span>
+    <span data-lang-text="en" hidden>© 2026 Jesús González Asenjo. Views on this site are my own and do not represent Pegasystems.</span>
+    <span><a href="/">jesusgonzalez.ai</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var titles = { es: "Reuniones y voz · Jesús González Asenjo", en: "Meetings and voice · Jesús González Asenjo" };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.dataset.lang !== l; });
+    document.querySelectorAll('[data-lang-text]').forEach(function (s) { s.hidden = s.dataset.langText !== l; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var fromUrl = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'es').toLowerCase();
+  if (fromUrl === 'es' || fromUrl === 'en') setLang(fromUrl);
+  else setLang(saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>
