@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un generalista y varios expertos · Jesús González Asenjo</title>
+<meta name="description" content="Un bot generalista que deriva cada pregunta a expertos por tema, y un Codificador que programa con revisión humana.">
+<meta name="author" content="Jesús González Asenjo">
+<link rel="canonical" href="https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d253d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Un generalista y varios expertos">
+<meta property="og:description" content="Un bot generalista que deriva cada pregunta a expertos por tema, y un Codificador que programa con revisión humana.">
+<meta property="og:url" content="https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/">
+<meta property="og:image" content="https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="Jesús González Asenjo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Un generalista y varios expertos","alternativeHeadline":"One generalist and several experts","datePublished":"2026-12-09","inLanguage":["es","en"],"author":{"@type":"Person","name":"Jesús González Asenjo","url":"https://jesusgonzalez.ai/"},"image":"https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/og.jpg","mainEntityOfPage":"https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/"}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="/" aria-label="Inicio / Home">JG</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= ESPAÑOL -->
+<main lang="es" data-lang="es" class="article">
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/">Mi recorrido con la IA</a> · Capítulo 1 de 10</p><h1>Un generalista y varios expertos</h1><div class="decide"><h2>Si decides</h2><ul><li><strong>Qué significa.</strong> Hablo con un solo agente. Él decide si responde o si pasa la pregunta a un experto de economía, compras, búsqueda, visión o imagen.</li><li><strong>Cuánto cuesta.</strong> Cada experto es un fichero de configuración con su prompt y sus herramientas. Añadir uno cuesta una tarde y retirarlo cuesta una línea.</li><li><strong>Qué haría yo.</strong> Empezar con un generalista, crear un experto solo cuando una pregunta se repita y retirar al que casi nadie use.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>El problema</h2><p class="first">Un único agente con todas las herramientas se pierde. Un agente por cada tema obliga a mí a elegir con quién hablo. Quería la comodidad de hablar con uno y la precisión de varios especialistas.</p><h2>Cómo lo resuelve</h2><p>El generalista lleva el correo, los suministros y las máquinas, y conoce una lista de expertos con una descripción de cada uno. Cuando una pregunta encaja con un experto, usa una herramienta de derivación. El experto trabaja con sus propias herramientas y devuelve la respuesta al generalista.</p><p>La derivación tiene un solo nivel, porque un experto no puede pasar la pregunta a otro. Eso evita cadenas largas y difíciles de seguir. Si pido una variación, el generalista recuerda a quién derivó la vez anterior.</p><p>El Codificador es un experto especial que programa. Un modelo de frontera escribe y revisa el plan. El modelo local programa en una copia del repositorio y pasa las comprobaciones. Yo veo el diff y apruebo o rechazo. Nunca toca secretos, la base de datos ni su propio código.</p></div><figure class="chart"><img src="esquema-es.webp" width="2200" height="1230" alt="Esquema de cómo se mueve la información en este capítulo: entrada, herramientas, modelo local y resultado."></figure><figure class="chart"><img src="codificador-es.webp" width="2200" height="1116" alt="Esquema del Codificador: plan, programa en una copia, comprobaciones y mi aprobación."></figure><div class="prose"><h2>Cómo se ve</h2><p>En la pantalla, el generalista deriva una pregunta de compras. Cuando pido guardar una nota, el sistema me enseña el cambio exacto y espera mi respuesta.</p></div><figure class="chart"><img src="pantalla-es.webp" width="2200" height="1352" alt="Recreación con datos ficticios de las pantallas de este capítulo."></figure><div class="prose"><h2>Lo que aprendí</h2><ul class="rules"><li>Menos expertos fue mejor. Retiré los expertos de correo, de suministros y de máquinas porque recibían de tres a cinco preguntas en 30 días, y el generalista las responde mejor con sus habilidades.</li><li>La verja de aprobación puede ser cómoda. En las tareas de bajo riesgo apruebo en bloque, con copia previa y botón de deshacer. Las acciones del navegador siguen pidiendo tarjeta cada vez.</li><li>Un cambio de modelo se juzga leyendo. Comparo las respuestas completas caso a caso y decido yo, no un porcentaje de aciertos.</li></ul></div><nav class="chapnav"><a href="/recorrido/">&larr; Índice del recorrido: Mi recorrido personal con la IA</a><a href="/recorrido/02-app-movil/">Capítulo siguiente: La app en el móvil &rarr;</a></nav></div></section>
+</main>
+
+<!-- ======================================================= ENGLISH -->
+<main lang="en" data-lang="en" class="article" hidden>
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/?lang=en">My journey to AI</a> · Chapter 1 of 10</p><h1>One generalist and several experts</h1><div class="decide"><h2>If you decide</h2><ul><li><strong>What it means.</strong> I talk to a single agent. It decides whether to answer or to pass the question to an expert in economy, shopping, search, vision or images.</li><li><strong>What it costs.</strong> Each expert is a configuration file with its prompt and its tools. Adding one takes an afternoon and removing it takes one line.</li><li><strong>What I would do.</strong> Start with a generalist, create an expert only when a question keeps coming back and retire the one almost nobody uses.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>The problem</h2><p class="first">A single agent with every tool gets lost. One agent per topic forces me to choose whom to talk to. I wanted the comfort of talking to one and the accuracy of several specialists.</p><h2>How it solves it</h2><p>The generalist handles email, utilities and machines, and knows a list of experts with a description of each. When a question fits an expert, it uses a handoff tool. The expert works with its own tools and returns the answer to the generalist.</p><p>A handoff has a single level, because an expert cannot pass the question on to another. That avoids long chains that are hard to follow. If I ask for a variation, the generalist remembers whom it handed the previous one to.</p><p>The Coder is a special expert that programs. A frontier model writes and reviews the plan. The local model codes in a copy of the repository and runs the checks. I look at the diff and approve or reject. It never touches secrets, the database or its own code.</p></div><figure class="chart"><img src="esquema-en.webp" width="2200" height="1116" alt="Diagram of how information moves in this chapter: input, tools, local model and result."></figure><figure class="chart"><img src="codificador-en.webp" width="2200" height="1074" alt="Diagram of the Coder: plan, code in a copy, checks and my approval."></figure><div class="prose"><h2>How it looks</h2><p>On the screen, the generalist hands a shopping question to an expert. When I ask it to save a note, the system shows me the exact change and waits for my answer.</p></div><figure class="chart"><img src="pantalla-en.webp" width="2200" height="1352" alt="Recreation with made-up data of this chapter&#x27;s screens."></figure><div class="prose"><h2>What I learned</h2><ul class="rules"><li>Fewer experts was better. I retired the email, utilities and machines experts because they got three to five questions in 30 days, and the generalist answers them better with its skills.</li><li>The approval gate can be comfortable. For low-risk tasks I approve in bulk, with a backup first and an undo button. Browser actions still ask for a card every time.</li><li>A model change is judged by reading. I compare full answers case by case and I decide, not a pass rate.</li></ul></div><nav class="chapnav"><a href="/recorrido/?lang=en">&larr; Journey index: My personal journey to AI</a><a href="/recorrido/02-app-movil/?lang=en">Next chapter: The app on my phone &rarr;</a></nav></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang-text="es">© 2026 Jesús González Asenjo. Las opiniones de esta web son mías y no representan a Pegasystems.</span>
+    <span data-lang-text="en" hidden>© 2026 Jesús González Asenjo. Views on this site are my own and do not represent Pegasystems.</span>
+    <span><a href="/">jesusgonzalez.ai</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var titles = { es: "Un generalista y varios expertos · Jesús González Asenjo", en: "One generalist and several experts · Jesús González Asenjo" };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.dataset.lang !== l; });
+    document.querySelectorAll('[data-lang-text]').forEach(function (s) { s.hidden = s.dataset.langText !== l; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var fromUrl = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'es').toLowerCase();
+  if (fromUrl === 'es' || fromUrl === 'en') setLang(fromUrl);
+  else setLang(saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>

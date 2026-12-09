@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La app en el móvil · Jesús González Asenjo</title>
+<meta name="description" content="Una app propia de Android con las pantallas Casa, Portada, Avisos y GeoIA, respuestas con gráficos, barra de contexto y desglose de tiempos.">
+<meta name="author" content="Jesús González Asenjo">
+<link rel="canonical" href="https://jesusgonzalez.ai/recorrido/02-app-movil/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d253d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La app en el móvil">
+<meta property="og:description" content="Una app propia de Android con las pantallas Casa, Portada, Avisos y GeoIA, respuestas con gráficos, barra de contexto y desglose de tiempos.">
+<meta property="og:url" content="https://jesusgonzalez.ai/recorrido/02-app-movil/">
+<meta property="og:image" content="https://jesusgonzalez.ai/recorrido/02-app-movil/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="Jesús González Asenjo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"La app en el móvil","alternativeHeadline":"The app on my phone","datePublished":"2026-12-09","inLanguage":["es","en"],"author":{"@type":"Person","name":"Jesús González Asenjo","url":"https://jesusgonzalez.ai/"},"image":"https://jesusgonzalez.ai/recorrido/02-app-movil/og.jpg","mainEntityOfPage":"https://jesusgonzalez.ai/recorrido/02-app-movil/"}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="/" aria-label="Inicio / Home">JG</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= ESPAÑOL -->
+<main lang="es" data-lang="es" class="article">
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/">Mi recorrido con la IA</a> · Capítulo 2 de 10</p><h1>La app en el móvil</h1><div class="decide"><h2>Si decides</h2><ul><li><strong>Qué significa.</strong> Tengo la casa, el parte de la mañana, los avisos y mis desplazamientos en el bolsillo, y puedo preguntar por texto o por voz.</li><li><strong>Cuánto cuesta.</strong> Es una app de React Native y Expo que habla con mi servidor de casa. Se actualiza sin pasar por una tienda de aplicaciones.</li><li><strong>Qué haría yo.</strong> Hacer que la app solo pinte lo que el servidor ya ha calculado, para que cada pantalla sea fácil de probar.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>El problema</h2><p class="first">Un bot en una página web no me servía fuera del escritorio. Necesitaba avisos que me llegaran, un resumen de la casa de un vistazo y poder preguntar con la voz, sin abrir nada más.</p><h2>Cómo lo resuelve</h2><p>La app es un cliente del servidor de casa. El servidor guarda los datos, aplica las reglas, calcula los gráficos y genera los avisos. La app recibe las respuestas en directo mientras el modelo las escribe y las notificaciones push cuando hay algo nuevo.</p><p>Casa muestra la energía y mi día en una sola pantalla. Portada convierte un aviso importante en una portada de periódico. Avisos reúne las notificaciones, con acciones como Aprobar plan. GeoIA resume mis estancias del día. La app no tiene un servicio público: solo habla con mi servidor.</p></div><figure class="chart"><img src="esquema-es.webp" width="2200" height="986" alt="Esquema de cómo se mueve la información en este capítulo: entrada, herramientas, modelo local y resultado."></figure><div class="prose"><h2>Cómo se ve</h2><p>La primera imagen reúne cuatro pantallas. La segunda muestra una respuesta con gráfico, la barra de contexto del modelo local y el desglose del tiempo de cada respuesta.</p><p>La barra de contexto indica cuánta memoria de conversación queda. El desglose reparte el tiempo entre leer, pensar, escribir y esperar a las herramientas, y me dice dónde mirar si una respuesta tarda.</p></div><figure class="chart"><img src="pantalla-es.webp" width="2200" height="1444" alt="Recreación con datos ficticios de las pantallas de este capítulo."></figure><figure class="chart"><img src="pantalla2-es.webp" width="2200" height="1698" alt="Recreación con datos ficticios: respuesta con gráfico, barra de contexto y desglose de tiempos."></figure><div class="prose"><h2>Lo que aprendí</h2><ul class="rules"><li>Una pantalla por pregunta. Fusioné dos pantallas en Casa y retiré las que ya no usaba, porque cada una era mantenimiento sin provecho.</li><li>Mostrar los tiempos cambia las decisiones. Ver cómo se reparte el tiempo me dice qué optimizar y qué no.</li><li>Habrá una demo interactiva más adelante, con datos inventados, para probar las pantallas sin instalar nada.</li></ul></div><nav class="chapnav"><a href="/recorrido/01-bots-y-expertos/">&larr; Capítulo anterior: Un generalista y varios expertos</a><a href="/recorrido/">Volver al índice</a><a href="/recorrido/03-calefaccion/">Capítulo siguiente: La calefacción de casa &rarr;</a></nav></div></section>
+</main>
+
+<!-- ======================================================= ENGLISH -->
+<main lang="en" data-lang="en" class="article" hidden>
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/?lang=en">My journey to AI</a> · Chapter 2 of 10</p><h1>The app on my phone</h1><div class="decide"><h2>If you decide</h2><ul><li><strong>What it means.</strong> I carry the house, the morning brief, the alerts and my movements in my pocket, and I can ask by text or by voice.</li><li><strong>What it costs.</strong> It is a React Native and Expo app that talks to my home server. It updates without going through an app store.</li><li><strong>What I would do.</strong> Make the app only draw what the server has already computed, so every screen is easy to test.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>The problem</h2><p class="first">A bot on a web page was not enough away from the desk. I needed alerts that reach me, a one-glance summary of the house and the ability to ask by voice without opening anything else.</p><h2>How it solves it</h2><p>The app is a client of the home server. The server keeps the data, applies the rules, computes the charts and generates the alerts. The app receives answers live while the model writes them, and push notifications when something is new.</p><p>Home shows energy and my day on one screen. Front page turns an important alert into a newspaper-style front page. Alerts gathers the notifications, with actions such as Approve plan. GeoAI summarises my stays during the day. The app has no public service: it only talks to my server.</p></div><figure class="chart"><img src="esquema-en.webp" width="2200" height="986" alt="Diagram of how information moves in this chapter: input, tools, local model and result."></figure><div class="prose"><h2>How it looks</h2><p>The first image gathers four screens. The second shows an answer with a chart, the local model&#x27;s context bar and the time breakdown of each answer.</p><p>The context bar shows how much conversation memory is left. The breakdown splits time between reading, thinking, writing and waiting for tools, and tells me where to look when an answer is slow.</p></div><figure class="chart"><img src="pantalla-en.webp" width="2200" height="1444" alt="Recreation with made-up data of this chapter&#x27;s screens."></figure><figure class="chart"><img src="pantalla2-en.webp" width="2200" height="1698" alt="Recreation with made-up data: answer with chart, context bar and time breakdown."></figure><div class="prose"><h2>What I learned</h2><ul class="rules"><li>One screen per question. I merged two screens into Home and retired the ones I no longer used, because each one was maintenance with no benefit.</li><li>Showing timings changes decisions. Seeing how time is split tells me what to optimise and what not to.</li><li>An interactive demo will come later, with invented data, to try the screens without installing anything.</li></ul></div><nav class="chapnav"><a href="/recorrido/01-bots-y-expertos/?lang=en">&larr; Previous chapter: One generalist and several experts</a><a href="/recorrido/?lang=en">Back to the index</a><a href="/recorrido/03-calefaccion/?lang=en">Next chapter: Heating the house &rarr;</a></nav></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang-text="es">© 2026 Jesús González Asenjo. Las opiniones de esta web son mías y no representan a Pegasystems.</span>
+    <span data-lang-text="en" hidden>© 2026 Jesús González Asenjo. Views on this site are my own and do not represent Pegasystems.</span>
+    <span><a href="/">jesusgonzalez.ai</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var titles = { es: "La app en el móvil · Jesús González Asenjo", en: "The app on my phone · Jesús González Asenjo" };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.dataset.lang !== l; });
+    document.querySelectorAll('[data-lang-text]').forEach(function (s) { s.hidden = s.dataset.langText !== l; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var fromUrl = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'es').toLowerCase();
+  if (fromUrl === 'es' || fromUrl === 'en') setLang(fromUrl);
+  else setLang(saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>

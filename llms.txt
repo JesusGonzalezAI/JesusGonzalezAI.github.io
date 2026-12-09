@@ -10,6 +10,13 @@
 
 - [Claude Code took 216 seconds to start. Now it takes 2.](https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/): four measured causes, their fixes and three rules of method (Spanish and English; startup 216 s to 2 s, cost per question 0.32 to 0.18 USD).
 
+## My journey to AI
+
+- [My personal journey to AI](https://jesusgonzalez.ai/recorrido/): A local AI on a home mini PC that helps me with heating, electricity, investments, email and meetings. Ten chapters with screens and diagrams. Personal project; screens are recreations with made-up data, except the chess board in chapter 8.
+- [One generalist and several experts](https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/): How questions are shared out and how the Coder programs.
+- [The app on my phone](https://jesusgonzalez.ai/recorrido/02-app-movil/): Home, Front page, Alerts and GeoAI in an Android app.
+- [Heating the house](https://jesusgonzalez.ai/recorrido/03-calefaccion/): A daily plan of air conditioning versus boiler, with per-room thermostats.
+
 ## Open source
 
 - [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from a local AI lab on an AMD Strix Halo mini PC (55 models, 503 runs, CSV data).

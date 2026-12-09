@@ -283,3 +283,15 @@ figure.chart { margin: 36px 0; max-width: 880px; }
 figure.chart img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--hairline); box-shadow: var(--shadow); }
 .rules { padding-left: 1.2em; display: grid; gap: 12px; }
 .prose .src { color: var(--ink-muted); font-size: 14px; margin-top: 28px; }
+
+/* Recorrido personal con la IA */
+.aviso { max-width: 46em; margin: 0 0 22px; padding: 14px 18px; border: 1px solid #f0c75e; background: color-mix(in srgb, #f0c75e 18%, var(--surface-1)); border-radius: var(--radius-sm); color: var(--ink-2); }
+.chapnav { display: grid; gap: 10px; margin: 44px 0 0; padding-top: 24px; border-top: 1px solid var(--hairline); max-width: 46em; }
+.chapnav a { font-weight: 550; }
+figure.chart figcaption { margin: 8px 2px 0; color: var(--ink-muted); font-size: 14px; }
+.card .num { margin: 0 0 6px; color: var(--accent); font-size: 13px; font-weight: 650; letter-spacing: 1.2px; text-transform: uppercase; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--accent); }
+.cards.chapters { margin: 8px 0 40px; }
+.linklist { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 16px; }
+.linklist li { padding: 16px 20px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--surface-1); }
