@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La gasolina · Jesús González Asenjo</title>
+<meta name="description" content="Cómo registro cada día el precio de la gasolina de una estación habitual y lo cuento en el parte de la mañana solo cuando es noticia.">
+<meta name="author" content="Jesús González Asenjo">
+<link rel="canonical" href="https://jesusgonzalez.ai/recorrido/05-gasolina/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d253d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La gasolina">
+<meta property="og:description" content="Cómo registro cada día el precio de la gasolina de una estación habitual y lo cuento en el parte de la mañana solo cuando es noticia.">
+<meta property="og:url" content="https://jesusgonzalez.ai/recorrido/05-gasolina/">
+<meta property="og:image" content="https://jesusgonzalez.ai/recorrido/05-gasolina/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="Jesús González Asenjo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"La gasolina","alternativeHeadline":"Fuel prices","datePublished":"2026-12-09","inLanguage":["es","en"],"author":{"@type":"Person","name":"Jesús González Asenjo","url":"https://jesusgonzalez.ai/"},"image":"https://jesusgonzalez.ai/recorrido/05-gasolina/og.jpg","mainEntityOfPage":"https://jesusgonzalez.ai/recorrido/05-gasolina/"}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="/" aria-label="Inicio / Home">JG</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= ESPAÑOL -->
+<main lang="es" data-lang="es" class="article">
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/">Mi recorrido con la IA</a> · Capítulo 5 de 10</p><h1>La gasolina</h1><div class="decide"><h2>Si decides</h2><ul><li><strong>Qué significa.</strong> Solo me entero del precio de la gasolina cuando baja y llega al mínimo de las últimas tres semanas. El resto de los días, silencio.</li><li><strong>Cuánto cuesta.</strong> Un proceso que se ejecuta una vez al día y una tabla pequeña. El modelo no interviene.</li><li><strong>Qué haría yo.</strong> Guardar el dato siempre y avisar pocas veces. Un aviso diario acaba ignorándose.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>El problema</h2><p class="first">El precio de la gasolina me importa un día de cada diez. Un aviso diario es ruido, y consultar una web cada mañana es trabajo. Quería enterarme solo cuando mereciera la pena.</p><h2>Cómo lo resuelve</h2><p>Cada día a las 07:00 un proceso guarda en una tabla el precio de la gasolina 95 de una estación que uso. Es una sola lectura de un sensor de la casa, así que cuesta casi nada.</p><p>A las 08:30 se prepara el parte de la mañana. Una regla mira la serie de las últimas tres semanas. Si el precio ha bajado y es el más bajo del periodo, añade una línea con el precio y la bajada. Si no, no dice nada.</p><p>También puedo preguntar desde la app «¿hay una gasolinera cerca?». Esa consulta usa datos abiertos de mapas y la ubicación de mi última posición, y no tiene relación con el precio.</p></div><figure class="chart"><img src="esquema-es.webp" width="2200" height="1034" alt="Esquema de cómo se mueve la información en este capítulo: entrada, herramientas, modelo local y resultado."></figure><div class="prose"><h2>Cómo se ve</h2><p>La imagen muestra una serie inventada de tres semanas y la línea que aparecería en el parte el día de la bajada.</p></div><figure class="chart"><img src="pantalla-es.webp" width="2200" height="972" alt="Recreación con datos ficticios de las pantallas de este capítulo."></figure><div class="prose"><h2>Lo que aprendí</h2><ul class="rules"><li>Quité un aviso anterior de «gasolina barata» porque lo marqué como ruido. El registro diario se quedó, y la noticia vive ahora dentro del parte.</li><li>Una regla sencilla basta. Comparar con la ventana de tres semanas me da lo que necesito sin ningún modelo.</li><li>Guardar datos sin avisar tiene valor. Dentro de unos meses podré ver cómo se ha movido el precio.</li></ul></div><nav class="chapnav"><a href="/recorrido/04-luz-y-suministros/">&larr; Capítulo anterior: La luz y los suministros</a><a href="/recorrido/">Volver al índice</a><a href="/recorrido/06-inversiones/">Capítulo siguiente: Las inversiones &rarr;</a></nav></div></section>
+</main>
+
+<!-- ======================================================= ENGLISH -->
+<main lang="en" data-lang="en" class="article" hidden>
+<section class="block art-head"><div class="wrap"><p class="label"><a href="/recorrido/?lang=en">My journey to AI</a> · Chapter 5 of 10</p><h1>Fuel prices</h1><div class="decide"><h2>If you decide</h2><ul><li><strong>What it means.</strong> I only hear about the petrol price when it drops to the lowest of the last three weeks. On every other day, silence.</li><li><strong>What it costs.</strong> A job that runs once a day and a small table. The model is not involved.</li><li><strong>What I would do.</strong> Always store the data and alert rarely. A daily alert ends up ignored.</li></ul></div></div></section><section class="block"><div class="wrap"><div class="prose"><h2>The problem</h2><p class="first">The petrol price matters to me one day in ten. A daily alert is noise, and checking a website every morning is work. I wanted to hear about it only when it was worth it.</p><h2>How it solves it</h2><p>Every day at 07:00 a job stores in a table the 95 petrol price at a station I use. It is a single reading of a sensor at home, so it costs almost nothing.</p><p>At 08:30 the morning brief is prepared. A rule looks at the series of the last three weeks. If the price has dropped and is the lowest of the period, it adds a line with the price and the drop. If not, it says nothing.</p><p>I can also ask from the app “is there a petrol station nearby?”. That query uses open map data and my last known position, and it has nothing to do with the price.</p></div><figure class="chart"><img src="esquema-en.webp" width="2200" height="1034" alt="Diagram of how information moves in this chapter: input, tools, local model and result."></figure><div class="prose"><h2>How it looks</h2><p>The image shows an invented three-week series and the line that would appear in the brief on the day of the drop.</p></div><figure class="chart"><img src="pantalla-en.webp" width="2200" height="972" alt="Recreation with made-up data of this chapter&#x27;s screens."></figure><div class="prose"><h2>What I learned</h2><ul class="rules"><li>I removed an earlier “cheap petrol” alert because I marked it as noise. The daily log stayed, and the news now lives inside the brief.</li><li>A simple rule is enough. Comparing with the three-week window gives me what I need without any model.</li><li>Storing data without alerting has value. In a few months I will be able to see how the price has moved.</li></ul></div><nav class="chapnav"><a href="/recorrido/04-luz-y-suministros/?lang=en">&larr; Previous chapter: Electricity and utilities</a><a href="/recorrido/?lang=en">Back to the index</a><a href="/recorrido/06-inversiones/?lang=en">Next chapter: Investments &rarr;</a></nav></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang-text="es">© 2026 Jesús González Asenjo. Las opiniones de esta web son mías y no representan a Pegasystems.</span>
+    <span data-lang-text="en" hidden>© 2026 Jesús González Asenjo. Views on this site are my own and do not represent Pegasystems.</span>
+    <span><a href="/">jesusgonzalez.ai</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var titles = { es: "La gasolina · Jesús González Asenjo", en: "Fuel prices · Jesús González Asenjo" };
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.dataset.lang !== l; });
+    document.querySelectorAll('[data-lang-text]').forEach(function (s) { s.hidden = s.dataset.langText !== l; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  var fromUrl = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'es').toLowerCase();
+  if (fromUrl === 'es' || fromUrl === 'en') setLang(fromUrl);
+  else setLang(saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>

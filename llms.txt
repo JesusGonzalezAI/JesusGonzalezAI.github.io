@@ -16,6 +16,10 @@
 - [One generalist and several experts](https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/): How questions are shared out and how the Coder programs.
 - [The app on my phone](https://jesusgonzalez.ai/recorrido/02-app-movil/): Home, Front page, Alerts and GeoAI in an Android app.
 - [Heating the house](https://jesusgonzalez.ai/recorrido/03-calefaccion/): A daily plan of air conditioning versus boiler, with per-room thermostats.
+- [Electricity and utilities](https://jesusgonzalez.ai/recorrido/04-luz-y-suministros/): Bills that come in by themselves, hourly prices and alerts.
+- [Fuel prices](https://jesusgonzalez.ai/recorrido/05-gasolina/): One line in the morning brief, only when the price drops.
+- [Investments](https://jesusgonzalez.ai/recorrido/06-inversiones/): The closing brief, a tool that does the maths and a second layer that gives opinions.
+- [Email](https://jesusgonzalez.ai/recorrido/07-correo/): Sorting three accounts without deleting anything.
 
 ## Open source
 
