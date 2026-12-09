@@ -295,3 +295,11 @@ figure.chart figcaption { margin: 8px 2px 0; color: var(--ink-muted); font-size:
 .cards.chapters { margin: 8px 0 40px; }
 .linklist { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 16px; }
 .linklist li { padding: 16px 20px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--surface-1); }
+
+/* Tablas de datos */
+.tabla { overflow-x: auto; margin: 0 0 20px; }
+table.datos { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.datos th, table.datos td { padding: 10px 12px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+table.datos thead th { color: var(--ink-muted); font-size: 13px; font-weight: 650; letter-spacing: 0.4px; }
+table.datos tbody th { color: var(--ink); font-weight: 550; max-width: 16em; }
+table.datos td { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
