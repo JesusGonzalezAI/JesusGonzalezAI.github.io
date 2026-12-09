@@ -8,6 +8,7 @@
 
 ## Writing
 
+- [Dumb model, smart model](https://jesusgonzalez.ai/articulos/modelo-tonto-modelo-listo/): local AI against cloud AI in three charts (Spanish and English): cloud 65, best local AI 25, typical local AI 11; a step up every few months; bigger is not faster; the gap between local and cloud moves in time instead of closing. Sources for every figure.
 - [What 3.13 quadrillion tokens say, checked against my lab](https://www.linkedin.com/posts/jes%C3%BAs-gonz%C3%A1lez-asenjo_ia-agentesdeia-modelosabiertos-share-7536433908423393280--jL1/): LinkedIn post in Spanish (2026-12-09). OpenRouter's State of AI 2026 crossed with home lab measurements: agent cost is what it re-reads, open-weight models do the work, models are replaced within months.
 - [Claude Code took 216 seconds to start. Now it takes 2.](https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/): four measured causes, their fixes and three rules of method (Spanish and English; startup 216 s to 2 s, cost per question 0.32 to 0.18 USD).
 

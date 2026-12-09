@@ -357,3 +357,9 @@ figure.chart a { display: block; }
   table.datos thead th:first-child, table.datos tbody th { width: 40%; max-width: none; overflow-wrap: normal; word-break: normal; hyphens: manual; }
   table.datos td { white-space: normal; overflow-wrap: break-word; }
 }
+
+/* Articulo con diapositivas */
+figure.slide { margin: 28px auto 40px; max-width: 560px; }
+figure.slide img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--hairline); box-shadow: var(--shadow); }
+.sources { padding-left: 1.2em; display: grid; gap: 10px; color: var(--ink-2); }
+.sources strong { color: var(--ink); }
