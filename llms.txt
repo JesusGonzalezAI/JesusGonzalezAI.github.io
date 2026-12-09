@@ -31,6 +31,7 @@
 - [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from a local AI lab on an AMD Strix Halo mini PC (55 models, 503 runs, CSV data).
 - [cifras](https://github.com/JesusGonzalezAI/cifras): Python library that checks that every number in an LLM answer comes from the data or a simple calculation.
 - [VNM-Control](https://github.com/JesusGonzalezAI/VNM-Control): PyQt6 overlay to tune force feedback live on VNM sim racing bases.
+- [home-chess](https://github.com/JesusGonzalezAI/home-chess): chess board for a phone next to a physical board. Stockfish grades every move in the browser and a local model only comments, never deciding anything about chess. Live demo, no server: https://jesusgonzalez.ai/home-chess/
 
 ## Links
 
