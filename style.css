@@ -259,3 +259,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 }
 
 [hidden] { display: none !important; }
+
+.card a.more { font-weight: 600; font-size: 15px; }
+.card p + p { margin-top: 12px; }
+.oss-all { margin: 28px 0 0; }
