@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jesusgonzalez.ai/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://jesusgonzalez.ai/sobre-mi/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://jesusgonzalez.ai/articulos/3-mil-billones-de-tokens/</loc>
@@ -14,6 +18,10 @@
   </url>
   <url>
     <loc>https://jesusgonzalez.ai/articulos/claude-code-216-a-2-segundos/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://jesusgonzalez.ai/home-chess/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
@@ -58,10 +66,6 @@
   </url>
   <url>
     <loc>https://jesusgonzalez.ai/recorrido/10-laboratorio/</loc>
-    <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
-    <loc>https://jesusgonzalez.ai/home-chess/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>

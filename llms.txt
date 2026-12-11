@@ -2,9 +2,12 @@
 
 > Principal Solutions Consultant at Pegasystems in Madrid, Spain. More than 23 years designing enterprise software solutions, the last seven with Spain's largest public sector accounts. Focus on solution strategy, public tenders and agentic AI. Runs a local AI lab at home on an AMD Strix Halo. Views are his own and do not represent Pegasystems.
 
+His thesis: the model is the least of it. What makes an AI work is what surrounds it: where the numbers come from, who tells it no and how you know it got better.
+
 ## Pages
 
-- [Home](https://jesusgonzalez.ai/): professional profile in Spanish and English. About, what he does, selected achievements, experience, recognition, areas, education and contact.
+- [Home](https://jesusgonzalez.ai/): the thesis, his writing with a thumbnail per piece, four lessons from his home AI, the lab and open source (Spanish and English).
+- [About](https://jesusgonzalez.ai/sobre-mi/): professional profile. About, what he does, selected achievements, experience, recognition, areas, education and contact.
 
 ## Writing
 
@@ -16,19 +19,19 @@
 
 - [My personal journey to AI](https://jesusgonzalez.ai/recorrido/): A local AI on a home mini PC that helps me with heating, electricity, investments, email and meetings. Ten chapters with screens and diagrams. Personal project; screens are recreations with made-up data, except the chess board in chapter 8.
 - [One generalist and several experts](https://jesusgonzalez.ai/recorrido/01-bots-y-expertos/): How questions are shared out and how the Coder programs.
-- [The app on my phone](https://jesusgonzalez.ai/recorrido/02-app-movil/): Home, Front page, Alerts and GeoAI in an Android app.
-- [Heating the house](https://jesusgonzalez.ai/recorrido/03-calefaccion/): A daily plan of air conditioning versus boiler, with per-room thermostats.
+- [The app on my phone](https://jesusgonzalez.ai/recorrido/02-app-movil/): Conversations with my experts, research and a daily front page with the highlights, in an Android app.
+- [Heating the house](https://jesusgonzalez.ai/recorrido/03-calefaccion/): Every room warm when it should be, air conditioning or boiler by the price of electricity, and the central air set aside if I go over the limit.
 - [Electricity and utilities](https://jesusgonzalez.ai/recorrido/04-luz-y-suministros/): Bills that come in by themselves, hourly prices and alerts.
 - [Fuel prices](https://jesusgonzalez.ai/recorrido/05-gasolina/): One line in the morning brief, only when the price drops.
-- [Investments](https://jesusgonzalez.ai/recorrido/06-inversiones/): The closing brief, a tool that does the maths and a second layer that gives opinions.
-- [Email](https://jesusgonzalez.ai/recorrido/07-correo/): Sorting three accounts without deleting anything.
+- [Money and investments](https://jesusgonzalez.ai/recorrido/06-inversiones/): A researcher for my money: bank transactions, watched payments, a closing brief and a second layer that gives opinions.
+- [Email](https://jesusgonzalez.ai/recorrido/07-correo/): It sorts three accounts, files documents in their folder on its own and deletes nothing.
 - [Chess with the family](https://jesusgonzalez.ai/recorrido/08-ajedrez/): Stockfish decides in the browser and the local model only comments.
 - [Meetings and voice](https://jesusgonzalez.ai/recorrido/09-reuniones-y-voz/): Record, transcribe and summarise without the audio leaving home.
 - [The lab and the plumbing](https://jesusgonzalez.ai/recorrido/10-laboratorio/): Measuring the models, protecting the agent and publishing what I learned.
 
 ## Open source
 
-- [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from a local AI lab on an AMD Strix Halo mini PC (55 models, 503 runs, CSV data).
+- [strix-halo-lab](https://github.com/JesusGonzalezAI/strix-halo-lab): benchmarks and field notes from a local AI lab on an AMD Strix Halo mini PC (56 models, CSV data).
 - [cifras](https://github.com/JesusGonzalezAI/cifras): Python library that checks that every number in an LLM answer comes from the data or a simple calculation.
 - [VNM-Control](https://github.com/JesusGonzalezAI/VNM-Control): PyQt6 overlay to tune force feedback live on VNM sim racing bases.
 - [home-chess](https://github.com/JesusGonzalezAI/home-chess): chess board for a phone next to a physical board. Stockfish grades every move in the browser and a local model only comments, never deciding anything about chess. Live demo, no server: https://jesusgonzalez.ai/home-chess/
